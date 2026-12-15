@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motor – OLX BBI</title>
+<link rel="stylesheet" href="styleOLX.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="logo" href="#"><span class="logo__olx">olx</span><span class="logo__sep"></span><span class="logo__bbi">BBI</span></a>
+    <label class="search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Cari di OLX...">
+    </label>
+    <button class="icon-btn" aria-label="Notifikasi">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>
+    </button>
+    <a class="btn-jual" href="#">+ Jual</a>
+  </div>
+</header>
+
+<main class="page">
+  <nav class="cats" aria-label="Kategori">
+    <a href="#"><i>▦</i>Lihat semua</a>
+    <a href="#"><i>🎁</i>Barang Gratis</a>
+    <a href="#"><i>🚗</i>Mobil</a>
+    <a href="#"><i>🏠</i>Properti</a>
+    <a href="#"><i>🏍️</i>Motor</a>
+    <a href="#"><i>🛠️</i>Jasa &amp; Lowongan...</a>
+    <a href="#"><i>📱</i>Handphone &amp; Gadget</a>
+    <a href="#"><i>🎸</i>Hobi &amp; Olahraga</a>
+    <a href="#"><i>🛋️</i>Rumah Tangga</a>
+    <a href="#"><i>👕</i>Keperluan Pribadi</a>
+    <a href="#"><i>🍼</i>Perlengkapan Bayi &amp; Anak</a>
+    <a href="#"><i>🖨️</i>Kantor &amp; Industri</a>
+  </nav>
+
+  <section class="banner">
+    <div class="logo logo--light"><span class="logo__olx">olx</span><span class="logo__sep"></span><span class="logo__bbi">BBI</span></div>
+    <div class="banner__text">
+      <h2>Jual &amp; Beli<br>Lebih Mudah di <b>OLX!</b></h2>
+      <p>Barang apapun, kapanpun, di mana pun.</p>
+    </div>
+    <div class="banner__art" aria-hidden="true"><span>🎧</span><span class="phone">olx</span><span>👟</span></div>
+    <a class="banner__cta" href="#">Jual Sekarang →</a>
+  </section>
+
+  <div class="layout">
+    <!-- Filter -->
+    <aside class="filter">
+      <div class="filter__head"><strong>⚙ Filter</strong><a href="#">Reset</a></div>
+
+      <details open class="fgroup">
+        <summary>Kategori</summary>
+        <label class="check"><input type="checkbox"> Elektronik</label>
+        <label class="check"><input type="checkbox"> Mobil</label>
+        <label class="check is-on"><input type="checkbox" checked> Motor</label>
+        <label class="check"><input type="checkbox"> Properti</label>
+        <label class="check"><input type="checkbox"> Fashion</label>
+        <a class="more" href="#">Lainnya ⌄</a>
+      </details>
+
+      <div class="fgroup">
+        <h4>Harga</h4>
+        <div class="price">
+          <input type="text" placeholder="Rp Min">
+          <input type="text" placeholder="Rp Maks">
+        </div>
+        <button class="btn-apply">Terapkan</button>
+      </div>
+
+      <details open class="fgroup">
+        <summary>Merek</summary>
+        <label class="check"><input type="checkbox"> Honda</label>
+        <label class="check"><input type="checkbox"> Yamaha</label>
+        <label class="check"><input type="checkbox"> Suzuki</label>
+        <label class="check"><input type="checkbox"> Kawasaki</label>
+        <a class="more" href="#">Lainnya ⌄</a>
+      </details>
+
+      <details open class="fgroup">
+        <summary>Tipe</summary>
+        <label class="check"><input type="checkbox"> Sport</label>
+        <label class="check"><input type="checkbox"> Matic</label>
+        <label class="check"><input type="checkbox"> Bebek</label>
+        <label class="check"><input type="checkbox"> Trail</label>
+      </details>
+    </aside>
+
+    <!-- Konten -->
+    <section class="content">
+      <div class="content__head">
+        <div>
+          <h1>Motor</h1>
+          <p>Temukan motor terbaik di OLX</p>
+        </div>
+        <div class="tools">
+          <button class="sort">Urutkan: Terbaru ⌄</button>
+          <div class="view">
+            <button class="is-on" aria-label="Grid">▦</button>
+            <button aria-label="List">☰</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="chips">
+        <button class="chip is-on">▦ Semua</button>
+        <button class="chip">Sport</button>
+        <button class="chip">Matic</button>
+        <button class="chip">Bebek</button>
+        <button class="chip">Trail</button>
+        <button class="chip">Lainnya ⌄</button>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card__img c1"><span>🏍️</span><button class="fav" aria-label="Favorit">♡</button></div>
+          <div class="card__body"><h3>Yamaha NMAX 155<br>Tahun 2023</h3><strong>Rp 28.500.000</strong><small>📍 Jakarta Selatan • 2 jam lalu</small></div>
+        </article>
+        <article class="card">
+          <div class="card__img c2"><span>🛵</span><button class="fav" aria-label="Favorit">♡</button></div>
+          <div class="card__body"><h3>Honda Beat 2023</h3><strong>Rp 17.500.000</strong><small>📍 Depok • 3 jam lalu</small></div>
+        </article>
+        <article class="card">
+          <div class="card__img c3"><span>🏍️</span><button class="fav" aria-label="Favorit">♡</button></div>
+          <div class="card__body"><h3>Yamaha Aerox 155<br>Tahun 2024</h3><strong>Rp 30.000.000</strong><small>📍 Bekasi • 4 jam lalu</small></div>
+        </article>
+        <article class="card">
+          <div class="card__img c4"><span>🛵</span><button class="fav" aria-label="Favorit">♡</button></div>
+          <div class="card__body"><h3>Honda Vario 160<br>Tahun 2023</h3><strong>Rp 24.000.000</strong><small>📍 Tangerang • 5 jam lalu</small></div>
+        </article>
+        <article class="card">
+          <div class="card__img c5"><span>🏍️</span><button class="fav" aria-label="Favorit">♡</button></div>
+          <div class="card__body"><h3>Suzuki Satria F150<br>Tahun 2022</h3><strong>Rp 20.000.000</strong><small>📍 Jakarta Utara • 6 jam lalu</small></div>
+        </article>
+        <article class="card">
+          <div class="card__img c6"><span>🏍️</span><button class="fav" aria-label="Favorit">♡</button></div>
+          <div class="card__body"><h3>Kawasaki Ninja 250<br>Tahun 2022</h3><strong>Rp 35.000.000</strong><small>📍 Bintaro • 7 jam lalu</small></div>
+        </article>
+        <article class="card">
+          <div class="card__img c7"><span>🛵</span><button class="fav" aria-label="Favorit">♡</button></div>
+          <div class="card__body"><h3>Honda PCX 160<br>Tahun 2024</h3><strong>Rp 32.500.000</strong><small>📍 Jakarta Barat • 7 jam lalu</small></div>
+        </article>
+        <article class="card">
+          <div class="card__img c8"><span>🛵</span><button class="fav" aria-label="Favorit">♡</button></div>
+          <div class="card__body"><h3>Yamaha Mio M3<br>Tahun 2021</h3><strong>Rp 14.000.000</strong><small>📍 Ciputat • 8 jam lalu</small></div>
+        </article>
+      </div>
+    </section>
+  </div>
+</main>
+</body>
+</html>
